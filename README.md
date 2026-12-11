@@ -1,16 +1,13 @@
 # Cafe Management System
 
-A desktop-based Cafe Management System developed using C# Windows Forms and SQL Server.
-
-## Project Overview
-
-This project was developed as a college project to manage different operations of a cafe through a Windows-based application.
+A desktop-based Cafe Management System developed using C# Windows Forms and SQL Server/LocalDB as a college project.
 
 ## Technologies Used
 
 - C#
 - Windows Forms
-- SQL Server
+- .NET Framework
+- SQL Server LocalDB
 - ADO.NET
 - Visual Studio
 
@@ -28,32 +25,17 @@ This project was developed as a college project to manage different operations o
 ## Key Features
 
 - User login
-- Add and update customer information
-- Employee management
-- Supplier management
-- Stock management
+- Customer and employee management
+- Supplier and stock management
 - Order processing
 - Bill generation and updating
 - Report generation
 - Database connectivity
 
-## Testing Approach
+## Testing Performed
 
-While developing the project, I checked the main user flows and different input conditions to make sure the application behaved as expected.
-
-Examples included:
-
-- Checking login with valid and invalid credentials
-- Checking required fields
-- Testing customer and employee data entry
-- Checking order creation
-- Checking billing calculations
-- Checking stock-related operations
-- Checking update operations
-- Verifying that entered data was correctly stored and retrieved from the database
+During development, I checked the main user flows and different input conditions to verify that the application behaved as expected. This included checking login inputs, data entry and update operations, order and billing flows, stock-related operations, and database data retrieval.
 
 ## What I Learned
 
-This project helped me understand C# application development, database connectivity, CRUD operations, and the importance of checking different user inputs and application flows.
-
-It also helped me develop a habit of comparing the expected result with the actual result while testing a feature.
+This project helped me understand C# application development, Windows Forms, database connectivity, CRUD operations, and the importance of checking different user inputs and application flows.
